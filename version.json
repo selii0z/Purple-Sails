@@ -1,0 +1,12 @@
+{
+ "code": 4,
+ "nom": "1.3",
+ "fichier": "Purple-Sails-1.3.apk",
+ "sha256": "706c0b206a515c2b3cf723ab35070e58944e363fd6d3e34d1cf6319a69438044",
+ "taille": 16425024,
+ "minimum": 0,
+ "notes": [
+  "Les mises à jour se font maintenant depuis le jeu",
+  "Écran d'entrée : Google ou invité"
+ ]
+}
