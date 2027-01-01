@@ -1,11 +1,11 @@
 {
- "code": 12,
- "nom": "1.8",
- "fichier": "Purple-Sails-1.8.apk",
- "sha256": "65f5136292951a80abb8a69a27268cf4bcb160aac5e605ff7f9c03402bd9acdd",
+ "code": 13,
+ "nom": "1.8.1",
+ "fichier": "Purple-Sails-1.8.1.apk",
+ "sha256": "3f04345d927db3820e2dd5fbca938d9a721388cca2655bb33bf297b6255c3a62",
  "taille": 22397543,
  "minimum": 0,
  "notes": [
-  "Jeu bien plus fluide et plus beau, et 2 nouveaux jeux à la Taverne : Tonneaux explosifs et Coffres piégés"
+  "Taverne : choisis Facile, Moyen ou Difficile. Le pirate en face est tiré au sort"
  ]
 }
