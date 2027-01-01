@@ -1,14 +1,12 @@
 {
- "code": 7,
- "nom": "1.6",
- "fichier": "Purple-Sails-1.6.apk",
- "sha256": "6881ee77820f02ce4859d94276867980477dbe0fc887e7b294cdcc0533072e0a",
- "taille": 16466247,
+ "code": 8,
+ "nom": "1.6.1",
+ "fichier": "Purple-Sails-1.6.1.apk",
+ "sha256": "45ae32d0cbfedab534a7a7ffe4861f10dda55758aa243daf6fd2bd9ff7ba408b",
+ "taille": 19166283,
  "minimum": 0,
  "notes": [
-  "La Taverne : trois nouveaux jeux en 1 contre 1",
-  "Poker des pirates : mise tes vies, bluffe et triche, avec un vrai jeu de 52 cartes",
-  "Dés du menteur, et Feu, Esquive, Recharge",
-  "Contre un pirate, à deux sur le même téléphone ou en ligne"
+  "Tes 52 cartes dessinées sont dans le poker",
+  "Touche une carte pour la voir en grand"
  ]
 }
