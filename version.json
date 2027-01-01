@@ -1,12 +1,13 @@
 {
- "code": 8,
- "nom": "1.6.1",
- "fichier": "Purple-Sails-1.6.1.apk",
- "sha256": "45ae32d0cbfedab534a7a7ffe4861f10dda55758aa243daf6fd2bd9ff7ba408b",
- "taille": 19166283,
+ "code": 9,
+ "nom": "1.6.2",
+ "fichier": "Purple-Sails-1.6.2.apk",
+ "sha256": "3e18c821245032a629751338ad1f0559b3657d0c941cfaf00228aa05b05cfcf4",
+ "taille": 19260562,
  "minimum": 0,
  "notes": [
-  "Tes 52 cartes dessinées sont dans le poker",
-  "Touche une carte pour la voir en grand"
+  "Poker : cartes bien droites sur la table, avec les personnages en plus grand",
+  "Nouveau dos de carte avec le logo Purple Sails",
+  "Les figures de pique et de carreau ont leur bon symbole"
  ]
 }
