@@ -1,11 +1,13 @@
 {
- "code": 5,
- "nom": "1.4",
- "fichier": "Purple-Sails-1.4.apk",
- "sha256": "1fb0ecf298a865f5566b56ba24fa93bbcb7d0151b784f71bd92a60e91bd7dd3a",
- "taille": 16425024,
+ "code": 6,
+ "nom": "1.5",
+ "fichier": "Purple-Sails-1.5.apk",
+ "sha256": "155c96fb5f1e67c776c4f2612fb1b94edb140e34faf7cb6b64eae0b5b70afe56",
+ "taille": 16437444,
  "minimum": 0,
  "notes": [
-  "Premier essai de la mise à jour depuis le jeu"
+  "Nouveau mode Voyage : une série sans fin, avec 16 reliques à 3 niveaux et 4 reliques maudites",
+  "Ennemis jurés : les pirates que tu élimines s'en souviennent et ont une prime sur leur tête",
+  "Ton record de Voyage dans les statistiques"
  ]
 }
