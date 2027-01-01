@@ -1,13 +1,11 @@
 {
- "code": 11,
- "nom": "1.7",
- "fichier": "Purple-Sails-1.7.apk",
- "sha256": "221021130d3028d592cd24dd270a4c83c9593ec3ba1facd799bad263b12f6879",
- "taille": 22385255,
+ "code": 12,
+ "nom": "1.8",
+ "fichier": "Purple-Sails-1.8.apk",
+ "sha256": "65f5136292951a80abb8a69a27268cf4bcb160aac5e605ff7f9c03402bd9acdd",
+ "taille": 22397543,
  "minimum": 0,
  "notes": [
-  "Chasse dans la brume : trouve ton adversaire caché sur une île en relief",
-  "Course au trésor : relance les dés si tu oses",
-  "Nouveaux palmiers et nouvelles plantes, plage plus naturelle"
+  "Jeu bien plus fluide et plus beau, et 2 nouveaux jeux à la Taverne : Tonneaux explosifs et Coffres piégés"
  ]
 }
